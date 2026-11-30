@@ -11,7 +11,7 @@
 >"Security Governance is the high-level framework of policies, rules, roles, and oversight established by leadership to ensure an organization’s cybersecurity aligns with its business goals, manages risks, and complies with laws."
 ---
 
-## คำแปลด้วย GenAI 2 ค่าย
+## คำแปลด้วย GenAI 2 ตัว
 
 * **Gemini:**
   **Governance (ธรรมาภิบาล / การกำกับดูแล) คือ ระบบ กฎระเบียบ นโยบาย โครงสร้าง และกระบวนการตัดสินใจ ที่ผู้บริหารหรือผู้มีอำนาจกำหนดขึ้น เพื่อใช้ควบคุม ตรวจสอบ และกำหนดทิศทางการทำงานขององค์กร (หรือประเทศ) ให้เป็นไปอย่างมีประสิทธิภาพ โปร่งใส ยุติธรรม และตรวจสอบได้
