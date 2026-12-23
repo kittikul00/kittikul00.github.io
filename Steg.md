@@ -1,3 +1,3 @@
-6730200421
+6730200421 กิตติชัย กึลจารึหิรัณย์
 
-![GroupWork](./image/cismas.png)
+![GroupWork](./image/Kittichai_newyear.png)
