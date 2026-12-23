@@ -8,7 +8,7 @@
 3. นายปิยกร คชานนท์ 6730200227 [Security1: Smoke Detector](https://Shiseko.github.io/smoke-detector) [Security2: Automated data backup restore](https://Shiseko.github.io/automated-data-backup-restore)
 4. นายมาวิน บุญศรี 6730200308 [Security1: Smoke Detector](https://Mawinbosri.github.io/Security_1) [Security2: Automated data backup restore](https://Mawinbosri.github.io/Security_2)
 
-## 1. Smoke Detector (เครื่องตรวจจับควันไฟ)
+## 1. Heat Detector (เครื่องตรวจจับควันไฟ)
 
 - **สถานที่พบเห็น:** หอในมหาวิทยาลัย, ร้านสะดวกซื้อ, โรงพยาบาล, ห้างสรรพสินค้า
 - **Type of Security Control:** `Physical Control`
@@ -16,4 +16,4 @@
 - **Control Function:** `Detective Control`
   - **เหตุผล:** ไม่ได้ป้องกันไม่ให้เกิดประกายไฟตั้งแต่ต้น แต่ทำหน้าที่ **ตรวจจับ (Detect)** อนุภาคควันหรือความร้อนผิดปกติขณะเกิดเหตุ แล้วส่งเสียงเตือนภัยเพื่อให้รับรู้และระงับเหตุได้ทันท่วงที
 
-![GroupWork](./image/security_control_group.jpg)
+![GroupWork](./image/smok.jpg)
