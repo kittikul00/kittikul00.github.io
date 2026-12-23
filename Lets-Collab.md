@@ -45,7 +45,7 @@ useradd kittichai
 passwd kittichai
 ```
 
-![Create Users](./image/create-users.png)
+![Create Users](./image/p2.png)
 
 ### 2. ตรวจสอบ IP ของเครื่อง Server
 
@@ -53,7 +53,7 @@ passwd kittichai
 ip a
 ```
 
-![Check IP](./image/checkip.png)
+![Check IP](./image/p1.png)
 
 ### 4. เชื่อมต่อจากเครื่องสมาชิก (Client)
 
